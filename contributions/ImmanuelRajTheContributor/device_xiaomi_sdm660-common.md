@@ -1,6 +1,6 @@
 # ImmanuelRajTheContributor/device_xiaomi_sdm660-common
 
-> Updated SDM660 device configuration, HAL and blob support, extraction, and build settings, including SELinux, blur, and device-doze behavior.
+> Updated SDM660 device configuration, blobs, and HAL support; adjusted blur and build settings, extraction, and SELinux policy during bring-up.
 
 [![Contributions](https://contrib.rocks/image?repo=ImmanuelRajTheContributor/device_xiaomi_sdm660-common)](https://github.com/ImmanuelRajTheContributor/device_xiaomi_sdm660-common/graphs/contributions)
 
