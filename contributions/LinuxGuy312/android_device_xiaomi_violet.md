@@ -1,6 +1,6 @@
 # LinuxGuy312/android_device_xiaomi_violet
 
-> Improved Violet audio echo-reference channel configuration and fixed the camera interface for ViLTE calls.
+> Added dual-channel echo reference support and fixed the camera interface for ViLTE.
 
 [![Contributions](https://contrib.rocks/image?repo=LinuxGuy312/android_device_xiaomi_violet)](https://github.com/LinuxGuy312/android_device_xiaomi_violet/graphs/contributions)
 
