@@ -1,6 +1,6 @@
 # rtCamp/snapwp
 
-> Set up Dependabot for automated dependency updates.
+> Added Dependabot configuration to keep project dependencies up to date.
 
 [![Contributions](https://contrib.rocks/image?repo=rtCamp/snapwp)](https://github.com/rtCamp/snapwp/graphs/contributions)
 

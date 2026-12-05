@@ -1,6 +1,6 @@
 # rtCamp/rtbiz-affiliate
 
-> Set up Dependabot for automated dependency updates.
+> Added Dependabot configuration to keep project dependencies up to date.
 
 [![Contributions](https://contrib.rocks/image?repo=rtCamp/rtbiz-affiliate)](https://github.com/rtCamp/rtbiz-affiliate/graphs/contributions)
 
