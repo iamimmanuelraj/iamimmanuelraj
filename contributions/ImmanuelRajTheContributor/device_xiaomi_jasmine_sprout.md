@@ -1,6 +1,6 @@
 # ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout
 
-> Updated jasmine_sprout product branding and device configuration, including battery capacity and stock screen density.
+> Refined Jasmine Sprout device configuration by updating branding, battery capacity, and display density, enabling Pixel-style settings, and removing unnecessary build targets and metadata.
 
 [![Contributions](https://contrib.rocks/image?repo=ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout)](https://github.com/ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout/graphs/contributions)
 
