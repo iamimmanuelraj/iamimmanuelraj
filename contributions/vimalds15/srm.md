@@ -1,6 +1,6 @@
 # vimalds15/srm
 
-> Improved site navigation and presentation with homepage links, section IDs, updated icons, research links, and footer changes.
+> Updated the site’s footer, home and section links, IDs, and icons, including renaming Career to Research.
 
 [![Contributions](https://contrib.rocks/image?repo=vimalds15/srm)](https://github.com/vimalds15/srm/graphs/contributions)
 
