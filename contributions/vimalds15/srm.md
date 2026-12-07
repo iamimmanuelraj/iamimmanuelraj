@@ -1,6 +1,6 @@
 # vimalds15/srm
 
-> Improved site navigation and section links, added IDs and icons, and updated the research and careers links.
+> Improved site navigation and presentation by adding home and section links, IDs, and icons, and updating the research and career sections.
 
 [![Contributions](https://contrib.rocks/image?repo=vimalds15/srm)](https://github.com/vimalds15/srm/graphs/contributions)
 

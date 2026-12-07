@@ -1,6 +1,6 @@
 # ImmanuelRajTheContributor/device_xiaomi_sdm660-common
 
-> Updated the SDM660 device configuration, blobs, and HAL support; adjusted build enforcement, blur defaults, extraction, and device-specific components.
+> Updated SDM660 device support with refreshed blobs, HAL and extraction changes, and build and policy adjustments.
 
 [![Contributions](https://contrib.rocks/image?repo=ImmanuelRajTheContributor/device_xiaomi_sdm660-common)](https://github.com/ImmanuelRajTheContributor/device_xiaomi_sdm660-common/graphs/contributions)
 
