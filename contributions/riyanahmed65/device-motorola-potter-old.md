@@ -1,6 +1,6 @@
 # riyanahmed65/device-motorola-potter-old
 
-> Added Legion-specific overlay support for the Motorola Potter device.
+> Added and included Legion-specific overlays for the potter device.
 
 [![Contributions](https://contrib.rocks/image?repo=riyanahmed65/device-motorola-potter-old)](https://github.com/riyanahmed65/device-motorola-potter-old/graphs/contributions)
 
