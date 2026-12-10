@@ -1,6 +1,6 @@
 # PalladiumOS-Devices/device_qcom_common-sepolicy
 
-> Improved common device SELinux policy support for legacy devices, fixing policy paths and cleaning up vendor and process references.
+> Improved common SELinux policy compatibility by adding legacy C2 policy and correcting policy paths and service handling.
 
 [![Contributions](https://contrib.rocks/image?repo=PalladiumOS-Devices/device_qcom_common-sepolicy)](https://github.com/PalladiumOS-Devices/device_qcom_common-sepolicy/graphs/contributions)
 

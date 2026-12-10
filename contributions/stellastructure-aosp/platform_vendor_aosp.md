@@ -1,6 +1,6 @@
 # stellastructure-aosp/platform_vendor_aosp
 
-> Improved Qualcomm and SDM660 board configuration, DRM_PP and master-side CP support, and Google app client ID and SystemUI dexpreopt handling.
+> Fixed Qualcomm board configuration and added SDM660 DRM and master-side CP support, alongside GMS and SystemUI dexpreopt updates.
 
 [![Contributions](https://contrib.rocks/image?repo=stellastructure-aosp/platform_vendor_aosp)](https://github.com/stellastructure-aosp/platform_vendor_aosp/graphs/contributions)
 

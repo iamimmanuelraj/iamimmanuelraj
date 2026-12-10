@@ -1,6 +1,6 @@
 # rishav-r3/device_xiaomi_jasmine_sdm660-common
 
-> Improved SDM660 audio and telephony support by building audio utilities from source, restoring telephony injection, and fixing the camera interface during ViLTE calls.
+> Improved SDM660 telephony and ViLTE camera support, and built audio utilities from source.
 
 [![Contributions](https://contrib.rocks/image?repo=rishav-r3/device_xiaomi_jasmine_sdm660-common)](https://github.com/rishav-r3/device_xiaomi_jasmine_sdm660-common/graphs/contributions)
 
