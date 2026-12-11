@@ -1,6 +1,6 @@
 # tempp-1/android_device_qcom_common
 
-> Improved shared Bluetooth board configuration ordering and made the advanced scanning property conditional for legacy platforms.
+> Corrected Bluetooth configuration inheritance order and limited the advanced-scan property to legacy platforms.
 
 [![Contributions](https://contrib.rocks/image?repo=tempp-1/android_device_qcom_common)](https://github.com/tempp-1/android_device_qcom_common/graphs/contributions)
 
