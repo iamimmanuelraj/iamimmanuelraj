@@ -1,6 +1,6 @@
 # ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout
 
-> Adjusted Jasmine Sprout product configuration, including branding, battery capacity, screen density, recovery builds, and build description.
+> Refined the jasmine_sprout device configuration with Pixel branding, stock display density, battery capacity, and build cleanup.
 
 [![Contributions](https://contrib.rocks/image?repo=ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout)](https://github.com/ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout/graphs/contributions)
 

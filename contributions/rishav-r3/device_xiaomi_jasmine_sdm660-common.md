@@ -1,6 +1,6 @@
 # rishav-r3/device_xiaomi_jasmine_sdm660-common
 
-> Fixed the camera interface for ViLTE calls and restored telephony injection while building libssrec and tinymix from source.
+> Built libssrec and tinymix from source, restored telephony injection, and fixed camera configuration for ViLTE calls.
 
 [![Contributions](https://contrib.rocks/image?repo=rishav-r3/device_xiaomi_jasmine_sdm660-common)](https://github.com/rishav-r3/device_xiaomi_jasmine_sdm660-common/graphs/contributions)
 
