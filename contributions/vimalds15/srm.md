@@ -1,6 +1,6 @@
 # vimalds15/srm
 
-> Updated site navigation with home and research links, added section IDs, refined footer content, and added icons for admissions, campus life, and academics.
+> Improved site navigation and presentation by adding home, career/research, and section links, IDs, icons, and footer updates.
 
 [![Contributions](https://contrib.rocks/image?repo=vimalds15/srm)](https://github.com/vimalds15/srm/graphs/contributions)
 
