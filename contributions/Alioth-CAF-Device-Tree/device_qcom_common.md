@@ -1,6 +1,6 @@
 # Alioth-CAF-Device-Tree/device_qcom_common
 
-> Corrected Bluetooth board-config inheritance order and limited the advanced-scan property to legacy platforms.
+> Corrected Bluetooth configuration inheritance order and limited the telephony advanced-scan property to legacy platforms.
 
 [![Contributions](https://contrib.rocks/image?repo=Alioth-CAF-Device-Tree/device_qcom_common)](https://github.com/Alioth-CAF-Device-Tree/device_qcom_common/graphs/contributions)
 
