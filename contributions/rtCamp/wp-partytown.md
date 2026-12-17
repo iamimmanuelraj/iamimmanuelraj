@@ -1,6 +1,6 @@
 # rtCamp/wp-partytown
 
-> Added Dependabot configuration and merged updates to Partytown, Simple Git, and the WordPress environment.
+> Added Dependabot configuration and merged dependency updates for the project’s JavaScript and WordPress packages.
 
 [![Contributions](https://contrib.rocks/image?repo=rtCamp/wp-partytown)](https://github.com/rtCamp/wp-partytown/graphs/contributions)
 
