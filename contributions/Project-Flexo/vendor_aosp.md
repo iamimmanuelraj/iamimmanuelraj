@@ -1,9 +1,7 @@
 # Project-Flexo/vendor_aosp
 
-> Refactored GMS client ID configuration and switched the vendor SystemUI package to SystemUIGoogle.
+> No commits were provided, so specific contributions cannot be determined.
 
 [![Contributions](https://contrib.rocks/image?repo=Project-Flexo/vendor_aosp)](https://github.com/Project-Flexo/vendor_aosp/graphs/contributions)
 
 ### Recent commits
-- vendor: GMS: Refactor setting of PRODUCT_GMS_CLIENTID_BASE
-- Vendor: SystemUI -> SystemUIGoogle
