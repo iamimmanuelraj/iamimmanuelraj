@@ -1,7 +1,9 @@
 # riyanahmed65/device-motorola-potter-old
 
-> No contribution details provided.
+> Added Legion-specific overlays and included the Legion overlay package for Potter.
 
 [![Contributions](https://contrib.rocks/image?repo=riyanahmed65/device-motorola-potter-old)](https://github.com/riyanahmed65/device-motorola-potter-old/graphs/contributions)
 
 ### Recent commits
+- potter: Include overlay-legion
+- potter: Add legion specific overlay

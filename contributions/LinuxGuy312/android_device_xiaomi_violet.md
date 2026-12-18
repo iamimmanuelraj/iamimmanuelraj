@@ -1,6 +1,6 @@
 # LinuxGuy312/android_device_xiaomi_violet
 
-> Added two-channel echo reference support and fixed camera configuration for ViLTE calls.
+> Configured two-channel audio for echo reference and fixed camera settings for ViLTE calls.
 
 [![Contributions](https://contrib.rocks/image?repo=LinuxGuy312/android_device_xiaomi_violet)](https://github.com/LinuxGuy312/android_device_xiaomi_violet/graphs/contributions)
 
