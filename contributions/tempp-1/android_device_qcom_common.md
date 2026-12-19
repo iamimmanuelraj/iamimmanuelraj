@@ -1,6 +1,6 @@
 # tempp-1/android_device_qcom_common
 
-> Corrected Bluetooth configuration inheritance and conditionally set the legacy-platform telephony scanning property.
+> Adjusted Bluetooth board-config inheritance and made the legacy-platform telephony advanced-scan property conditional.
 
 [![Contributions](https://contrib.rocks/image?repo=tempp-1/android_device_qcom_common)](https://github.com/tempp-1/android_device_qcom_common/graphs/contributions)
 
