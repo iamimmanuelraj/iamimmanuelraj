@@ -1,7 +1,9 @@
 # firefly60/decommonized-device_xiaomi_miatoll
 
-> No commit messages were provided, so contributions can't be summarized.
+> Added ViLTE properties and enabled Camera2 API support for legacy targets on the miatoll device.
 
 [![Contributions](https://contrib.rocks/image?repo=firefly60/decommonized-device_xiaomi_miatoll)](https://github.com/firefly60/decommonized-device_xiaomi_miatoll/graphs/contributions)
 
 ### Recent commits
+- miatoll: properties: Add ViLTE props
+- miatoll: prop: Enable Camera2API for legacy targets
