@@ -1,6 +1,6 @@
 # Black-Iron-Project/vendor_aosp
 
-> Improved Qualcomm board configuration and SDM660 support, including DRM_PP and master-side CP, and updated GMS settings and SystemUIGoogle dexpreopt.
+> Refined Qualcomm board configuration and SDM660 support, including DRM_PP and master-side CP, and updated GMS configuration and SystemUI dexpreopt.
 
 [![Contributions](https://contrib.rocks/image?repo=Black-Iron-Project/vendor_aosp)](https://github.com/Black-Iron-Project/vendor_aosp/graphs/contributions)
 
