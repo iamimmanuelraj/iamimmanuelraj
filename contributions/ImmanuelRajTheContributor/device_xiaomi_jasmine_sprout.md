@@ -1,13 +1,7 @@
 # ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout
 
-> Refined jasmine_sprout product branding and device configuration, including battery capacity and screen density, and excluded TWRP from builds.
+> No commit details provided to summarize.
 
 [![Contributions](https://contrib.rocks/image?repo=ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout)](https://github.com/ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout/graphs/contributions)
 
 ### Recent commits
-- jasmine_sprout: Pixelize
-- jasmine_sprout: Capitalize PRODUCT_BRAND
-- jasmine_sprout: Dont build twrp
-- jasmine_sprout: Add battery capacity
-- jasmine_sprout: screen_density: Change to stock values
-- jasmine_sprout: Remove build desc
