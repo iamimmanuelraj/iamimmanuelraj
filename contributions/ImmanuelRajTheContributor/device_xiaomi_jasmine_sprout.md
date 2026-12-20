@@ -1,6 +1,6 @@
 # ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout
 
-> Updated the jasmine_sprout product branding and device configuration, including battery capacity and stock screen density, and removed the build description and TWRP build.
+> Refined Jasmine Sprout product configuration with Pixel branding, stock display density and battery capacity, and removed TWRP and build-description settings.
 
 [![Contributions](https://contrib.rocks/image?repo=ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout)](https://github.com/ImmanuelRajTheContributor/device_xiaomi_jasmine_sprout/graphs/contributions)
 
