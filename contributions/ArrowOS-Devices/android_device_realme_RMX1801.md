@@ -1,7 +1,10 @@
 # ArrowOS-Devices/android_device_realme_RMX1801
 
-> No commit details were provided, so contributions can’t be described from this list.
+> Switched the RMX1801 graphics rendering backend to OpenGL and removed outdated graphics properties.
 
 [![Contributions](https://contrib.rocks/image?repo=ArrowOS-Devices/android_device_realme_RMX1801)](https://github.com/ArrowOS-Devices/android_device_realme_RMX1801/graphs/contributions)
 
 ### Recent commits
+- RMX1801: Switch to OpenGL rendering backend
+- RMX1801: Switch to OpenGL rendering backend
+- RMX1801: Remove some graphic props

@@ -1,7 +1,9 @@
 # rtCamp/snapwp
 
-> No commit details were provided, so contributions can’t be described from this list.
+> Added Dependabot configuration to automate dependency update pull requests.
 
 [![Contributions](https://contrib.rocks/image?repo=rtCamp/snapwp)](https://github.com/rtCamp/snapwp/graphs/contributions)
 
 ### Recent commits
+- Merge pull request #193 from rtCamp/chore/add-dependabot-xyz
+- chore: add dependabot configuration

@@ -1,7 +1,9 @@
 # LinuxGuy312/android_device_xiaomi_violet
 
-> No commit details were provided, so contributions can’t be described from this list.
+> Added dual-channel echo reference support and fixed camera configuration for ViLTE calls.
 
 [![Contributions](https://contrib.rocks/image?repo=LinuxGuy312/android_device_xiaomi_violet)](https://github.com/LinuxGuy312/android_device_xiaomi_violet/graphs/contributions)
 
 ### Recent commits
+- violet: Add two channels for echo referece
+- violet: props: Fix cam interface on vilte calls
