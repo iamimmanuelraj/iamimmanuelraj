@@ -1,6 +1,6 @@
 # TwistUI/vendor_aosp
 
-> Improved Qualcomm board configuration and SDM660 support, added master-side CP and DRM_PP handling, and refined GMS and SystemUIGoogle build settings.
+> Improved Qualcomm board configuration and SDM660 support, including DRM_PP and master-side CP; updated GMS configuration and SystemUIGoogle dexpreopt.
 
 [![Contributions](https://contrib.rocks/image?repo=TwistUI/vendor_aosp)](https://github.com/TwistUI/vendor_aosp/graphs/contributions)
 

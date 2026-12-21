@@ -1,6 +1,6 @@
 # voidxog/android_device_xiaomi_lavender
 
-> Enhanced Lavender device support with double-tap-to-wake proximity checks, Wi-Fi options, updated media profiles, and power, build, and filesystem configuration changes.
+> Refined Lavender’s double-tap-to-wake proximity behavior and updated shared device media, Wi-Fi, power-management, and build configurations.
 
 [![Contributions](https://contrib.rocks/image?repo=voidxog/android_device_xiaomi_lavender)](https://github.com/voidxog/android_device_xiaomi_lavender/graphs/contributions)
 

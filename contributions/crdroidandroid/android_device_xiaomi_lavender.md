@@ -1,6 +1,6 @@
 # crdroidandroid/android_device_xiaomi_lavender
 
-> Improved Lavender double-tap-to-wake behavior with proximity checks and migrated the overlay to RRO.
+> Improved Lavender’s double-tap-to-wake proximity behavior and switched its overlay configuration to RRO.
 
 [![Contributions](https://contrib.rocks/image?repo=crdroidandroid/android_device_xiaomi_lavender)](https://github.com/crdroidandroid/android_device_xiaomi_lavender/graphs/contributions)
 
