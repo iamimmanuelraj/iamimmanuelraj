@@ -1,6 +1,6 @@
 # voidxog/android_device_xiaomi_lavender
 
-> Updated lavender and SDM660 device configuration, including double-tap-to-wake proximity checks, Wi-Fi options, media support, and filesystem settings.
+> Refined lavender and SDM660 device behavior with proximity checks for double-tap-to-wake, Wi-Fi options, media updates, and system configuration changes.
 
 [![Contributions](https://contrib.rocks/image?repo=voidxog/android_device_xiaomi_lavender)](https://github.com/voidxog/android_device_xiaomi_lavender/graphs/contributions)
 

@@ -1,6 +1,6 @@
 # PalladiumOS-Devices/device_qcom_common-sepolicy
 
-> Added C2 SELinux policy for legacy devices and corrected vendor policy integration, paths, and LMKD labels.
+> Added legacy-device C2 SELinux policy and fixed policy paths and vendor handling.
 
 [![Contributions](https://contrib.rocks/image?repo=PalladiumOS-Devices/device_qcom_common-sepolicy)](https://github.com/PalladiumOS-Devices/device_qcom_common-sepolicy/graphs/contributions)
 
