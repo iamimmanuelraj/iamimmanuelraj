@@ -1,6 +1,6 @@
 # rishav-r3/device_xiaomi_jasmine_sdm660-common
 
-> Built audio utilities from source and fixed ViLTE camera configuration while restoring telephony injection.
+> Improved Jasmine SDM660 audio and telephony support by building libssrec and tinymix from source, restoring telephony injection, and fixing ViLTE camera properties.
 
 [![Contributions](https://contrib.rocks/image?repo=rishav-r3/device_xiaomi_jasmine_sdm660-common)](https://github.com/rishav-r3/device_xiaomi_jasmine_sdm660-common/graphs/contributions)
 
