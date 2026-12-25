@@ -1,6 +1,6 @@
 # shinchanbuilds/device_qcom_common
 
-> Corrected Bluetooth configuration inheritance and limited the advanced-scan property to legacy platforms.
+> Adjusted Bluetooth config inheritance and conditioned the telephony advanced-scan property for legacy platforms.
 
 [![Contributions](https://contrib.rocks/image?repo=shinchanbuilds/device_qcom_common)](https://github.com/shinchanbuilds/device_qcom_common/graphs/contributions)
 
