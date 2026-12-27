@@ -1,6 +1,6 @@
 # voidxog/android_device_xiaomi_lavender
 
-> Enhanced Lavender/SDM660 device support with proximity-aware wake, updated media and Wi-Fi configuration, and streamlined services, properties, and build settings.
+> Improved Lavender and SDM660 device configuration across wake gestures, media, Wi-Fi, security, power management, and build optimization.
 
 [![Contributions](https://contrib.rocks/image?repo=voidxog/android_device_xiaomi_lavender)](https://github.com/voidxog/android_device_xiaomi_lavender/graphs/contributions)
 
