@@ -1,6 +1,6 @@
 # rtCamp/nginx-helper
 
-<!-- AI_DESC -->
+> Added Dependabot configuration and merged dependency updates, along with a Copilot code review runner.
 
 [![Contributions](https://contrib.rocks/image?repo=rtCamp/nginx-helper)](https://github.com/rtCamp/nginx-helper/graphs/contributions)
 

@@ -1,6 +1,6 @@
 # rtCamp/snapwp
 
-<!-- AI_DESC -->
+> Added Dependabot configuration.
 
 [![Contributions](https://contrib.rocks/image?repo=rtCamp/snapwp)](https://github.com/rtCamp/snapwp/graphs/contributions)
 

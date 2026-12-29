@@ -1,6 +1,6 @@
 # rtCamp/wp-partytown
 
-<!-- AI_DESC -->
+> Added Dependabot configuration and merged updates to the Partytown, WordPress, and simple-git dependencies.
 
 [![Contributions](https://contrib.rocks/image?repo=rtCamp/wp-partytown)](https://github.com/rtCamp/wp-partytown/graphs/contributions)
 

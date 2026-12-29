@@ -1,6 +1,6 @@
 # Black-Iron-Project/vendor_aosp
 
-<!-- AI_DESC -->
+> Improved Qualcomm board configuration and SDM660 support, and updated GMS configuration and SystemUIGoogle optimization.
 
 [![Contributions](https://contrib.rocks/image?repo=Black-Iron-Project/vendor_aosp)](https://github.com/Black-Iron-Project/vendor_aosp/graphs/contributions)
 
