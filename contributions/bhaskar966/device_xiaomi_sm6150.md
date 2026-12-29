@@ -1,6 +1,6 @@
 # bhaskar966/device_xiaomi_sm6150
 
-> Enabled Camera2 API for legacy targets and fixed camera behavior during ViLTE calls.
+<!-- AI_DESC -->
 
 [![Contributions](https://contrib.rocks/image?repo=bhaskar966/device_xiaomi_sm6150)](https://github.com/bhaskar966/device_xiaomi_sm6150/graphs/contributions)
 
