@@ -826,19 +826,19 @@ Projects I've contributed to — auto-updated every 6 hours.
 
 ---
 
-## [3rabDevs/packages_apps_Settings](./contributions/3rabDevs/packages_apps_Settings.md)
-
-<!-- AI_DESC -->
-
-[![Contributions](https://contrib.rocks/image?repo=3rabDevs/packages_apps_Settings)](https://github.com/3rabDevs/packages_apps_Settings/graphs/contributions)
-
----
-
 ## [Spark-Devices/android_device_xiaomi_tulip](./contributions/Spark-Devices/android_device_xiaomi_tulip.md)
 
 <!-- AI_DESC -->
 
 [![Contributions](https://contrib.rocks/image?repo=Spark-Devices/android_device_xiaomi_tulip)](https://github.com/Spark-Devices/android_device_xiaomi_tulip/graphs/contributions)
+
+---
+
+## [3rabDevs/packages_apps_Settings](./contributions/3rabDevs/packages_apps_Settings.md)
+
+<!-- AI_DESC -->
+
+[![Contributions](https://contrib.rocks/image?repo=3rabDevs/packages_apps_Settings)](https://github.com/3rabDevs/packages_apps_Settings/graphs/contributions)
 
 ---
 
