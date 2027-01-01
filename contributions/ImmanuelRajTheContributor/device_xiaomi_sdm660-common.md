@@ -1,6 +1,6 @@
 # ImmanuelRajTheContributor/device_xiaomi_sdm660-common
 
-> Updated SDM660 device support with newer blobs and 4.14 HALs, adjusted build and security settings, and switched to standalone blob extraction.
+> Updated device blobs and HAL configuration, refined SELinux and display settings, and adjusted extraction and device-specific build options.
 
 [![Contributions](https://contrib.rocks/image?repo=ImmanuelRajTheContributor/device_xiaomi_sdm660-common)](https://github.com/ImmanuelRajTheContributor/device_xiaomi_sdm660-common/graphs/contributions)
 
