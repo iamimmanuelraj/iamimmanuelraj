@@ -1,6 +1,6 @@
 # rtCamp/rtbiz-affiliate
 
-<!-- AI_DESC -->
+> Added Dependabot configuration to automate dependency update management.
 
 [![Contributions](https://contrib.rocks/image?repo=rtCamp/rtbiz-affiliate)](https://github.com/rtCamp/rtbiz-affiliate/graphs/contributions)
 

@@ -1,6 +1,6 @@
 # rtCamp/api_playwright_utils
 
-<!-- AI_DESC -->
+> Added Dependabot configuration and merged dependency updates for the project’s environment, test, and Playwright packages.
 
 [![Contributions](https://contrib.rocks/image?repo=rtCamp/api_playwright_utils)](https://github.com/rtCamp/api_playwright_utils/graphs/contributions)
 
