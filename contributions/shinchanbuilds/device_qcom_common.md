@@ -1,6 +1,6 @@
 # shinchanbuilds/device_qcom_common
 
-> Adjusted Bluetooth configuration inheritance and conditionally set the telephony advanced-scan property on legacy platforms.
+> Adjusted Bluetooth board-config inheritance and conditionally set the legacy-platform telephony advanced-scan property.
 
 [![Contributions](https://contrib.rocks/image?repo=shinchanbuilds/device_qcom_common)](https://github.com/shinchanbuilds/device_qcom_common/graphs/contributions)
 
